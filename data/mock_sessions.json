@@ -1,0 +1,252 @@
+[
+  {
+    "SessionID": "PSM-20261201-001",
+    "User": "jsmith",
+    "TargetAccount": "root@linux-srv-01",
+    "RemoteAddress": "10.20.30.41",
+    "Protocol": "SSH",
+    "Safe": "LinuxServers",
+    "Start": "2026-12-01T08:12:04Z",
+    "End": "2026-12-01T08:47:19Z"
+  },
+  {
+    "SessionID": "PSM-20261201-002",
+    "User": "dbadmin",
+    "TargetAccount": "oracle@db-prod-02",
+    "RemoteAddress": "10.20.30.55",
+    "Protocol": "RDP",
+    "Safe": "DBAccounts",
+    "Start": "2026-12-01T09:03:27Z",
+    "End": "2026-12-01T10:15:02Z"
+  },
+  {
+    "SessionID": "PSM-20261201-003",
+    "User": "svc_deploy",
+    "TargetAccount": "deploy@app-node-07",
+    "RemoteAddress": "192.168.10.23",
+    "Protocol": "SSH",
+    "Safe": "LinuxServers",
+    "Start": "2026-12-01T10:22:11Z",
+    "End": "2026-12-01T10:58:44Z"
+  },
+  {
+    "SessionID": "PSM-20261201-004",
+    "User": "mrodriguez",
+    "TargetAccount": "administrator@win-dc-01",
+    "RemoteAddress": "172.16.5.12",
+    "Protocol": "RDP",
+    "Safe": "WindowsAdmins",
+    "Start": "2026-12-01T11:05:00Z",
+    "End": "2026-12-01T11:52:31Z"
+  },
+  {
+    "SessionID": "PSM-20261201-005",
+    "User": "jsmith",
+    "TargetAccount": "root@linux-srv-04",
+    "RemoteAddress": "10.20.30.44",
+    "Protocol": "SSH",
+    "Safe": "LinuxServers",
+    "Start": "2026-12-01T13:14:09Z",
+    "End": "2026-12-01T13:40:55Z"
+  },
+  {
+    "SessionID": "PSM-20261202-006",
+    "User": "dbadmin",
+    "TargetAccount": "postgres@db-prod-05",
+    "RemoteAddress": "10.20.30.58",
+    "Protocol": "RDP",
+    "Safe": "DBAccounts",
+    "Start": "2026-12-02T07:45:18Z",
+    "End": "2026-12-02T08:30:12Z"
+  },
+  {
+    "SessionID": "PSM-20261202-007",
+    "User": "svc_deploy",
+    "TargetAccount": "deploy@app-node-12",
+    "RemoteAddress": "192.168.10.28",
+    "Protocol": "SSH",
+    "Safe": "LinuxServers",
+    "Start": "2026-12-02T09:02:33Z",
+    "End": "2026-12-02T09:21:47Z"
+  },
+  {
+    "SessionID": "PSM-20261202-008",
+    "User": "mrodriguez",
+    "TargetAccount": "administrator@win-dc-02",
+    "RemoteAddress": "172.16.5.14",
+    "Protocol": "RDP",
+    "Safe": "WindowsAdmins",
+    "Start": "2026-12-02T10:11:05Z",
+    "End": "2026-12-02T12:03:49Z"
+  },
+  {
+    "SessionID": "PSM-20261202-009",
+    "User": "agarcia",
+    "TargetAccount": "root@linux-srv-09",
+    "RemoteAddress": "10.20.30.49",
+    "Protocol": "SSH",
+    "Safe": "LinuxServers",
+    "Start": "2026-12-02T14:27:50Z",
+    "End": "2026-12-02T14:55:03Z"
+  },
+  {
+    "SessionID": "PSM-20261203-010",
+    "User": "dbadmin",
+    "TargetAccount": "mysql@db-prod-08",
+    "RemoteAddress": "10.20.30.61",
+    "Protocol": "RDP",
+    "Safe": "DBAccounts",
+    "Start": "2026-12-03T08:00:00Z",
+    "End": "2026-12-03T08:44:26Z"
+  },
+  {
+    "SessionID": "PSM-20261203-011",
+    "User": "svc_deploy",
+    "TargetAccount": "deploy@app-node-03",
+    "RemoteAddress": "192.168.10.19",
+    "Protocol": "SSH",
+    "Safe": "LinuxServers",
+    "Start": "2026-12-03T09:30:15Z",
+    "End": "2026-12-03T09:52:40Z"
+  },
+  {
+    "SessionID": "PSM-20261203-012",
+    "User": "mrodriguez",
+    "TargetAccount": "administrator@win-app-05",
+    "RemoteAddress": "172.16.5.22",
+    "Protocol": "RDP",
+    "Safe": "WindowsAdmins",
+    "Start": "2026-12-03T11:18:33Z",
+    "End": "2026-12-03T11:59:12Z"
+  },
+  {
+    "SessionID": "PSM-20261203-013",
+    "User": "jsmith",
+    "TargetAccount": "root@linux-srv-02",
+    "RemoteAddress": "10.20.30.42",
+    "Protocol": "SSH",
+    "Safe": "LinuxServers",
+    "Start": "2026-12-03T15:42:01Z",
+    "End": null
+  },
+  {
+    "SessionID": "PSM-20261204-014",
+    "User": "dbadmin",
+    "TargetAccount": "oracle@db-prod-01",
+    "RemoteAddress": "10.20.30.54",
+    "Protocol": "RDP",
+    "Safe": "DBAccounts",
+    "Start": "2026-12-04T07:55:20Z",
+    "End": "2026-12-04T08:39:58Z"
+  },
+  {
+    "SessionID": "PSM-20261204-015",
+    "User": "agarcia",
+    "TargetAccount": "deploy@app-node-08",
+    "RemoteAddress": "192.168.10.24",
+    "Protocol": "SSH",
+    "Safe": "LinuxServers",
+    "Start": "2026-12-04T09:14:47Z",
+    "End": "2026-12-04T09:36:22Z"
+  },
+  {
+    "SessionID": "PSM-20261204-016",
+    "User": "mrodriguez",
+    "TargetAccount": "administrator@win-dc-03",
+    "RemoteAddress": "172.16.5.31",
+    "Protocol": "RDP",
+    "Safe": "WindowsAdmins",
+    "Start": "2026-12-04T10:48:10Z",
+    "End": "2026-12-04T11:30:45Z"
+  },
+  {
+    "SessionID": "PSM-20261204-017",
+    "User": "svc_deploy",
+    "TargetAccount": "deploy@app-node-15",
+    "RemoteAddress": "192.168.10.31",
+    "Protocol": "SSH",
+    "Safe": "LinuxServers",
+    "Start": "2026-12-04T13:05:09Z",
+    "End": "2026-12-04T13:28:37Z"
+  },
+  {
+    "SessionID": "PSM-20261205-018",
+    "User": "jsmith",
+    "TargetAccount": "root@linux-srv-06",
+    "RemoteAddress": "10.20.30.46",
+    "Protocol": "SSH",
+    "Safe": "LinuxServers",
+    "Start": "2026-12-05T08:20:00Z",
+    "End": "2026-12-05T08:58:14Z"
+  },
+  {
+    "SessionID": "PSM-20261205-019",
+    "User": "dbadmin",
+    "TargetAccount": "postgres@db-prod-03",
+    "RemoteAddress": "10.20.30.56",
+    "Protocol": "RDP",
+    "Safe": "DBAccounts",
+    "Start": "2026-12-05T09:41:27Z",
+    "End": "2026-12-05T10:22:03Z"
+  },
+  {
+    "SessionID": "PSM-20261205-020",
+    "User": "mrodriguez",
+    "TargetAccount": "administrator@win-app-09",
+    "RemoteAddress": "172.16.5.40",
+    "Protocol": "RDP",
+    "Safe": "WindowsAdmins",
+    "Start": "2026-12-05T11:15:52Z",
+    "End": "2026-12-05T12:04:18Z"
+  },
+  {
+    "SessionID": "PSM-20261205-021",
+    "User": "agarcia",
+    "TargetAccount": "root@linux-srv-11",
+    "RemoteAddress": "10.20.30.51",
+    "Protocol": "SSH",
+    "Safe": "LinuxServers",
+    "Start": "2026-12-05T14:33:41Z",
+    "End": null
+  },
+  {
+    "SessionID": "PSM-20261206-022",
+    "User": "svc_deploy",
+    "TargetAccount": "deploy@app-node-01",
+    "RemoteAddress": "192.168.10.17",
+    "Protocol": "SSH",
+    "Safe": "LinuxServers",
+    "Start": "2026-12-06T07:12:30Z",
+    "End": "2026-12-06T07:34:56Z"
+  },
+  {
+    "SessionID": "PSM-20261206-023",
+    "User": "dbadmin",
+    "TargetAccount": "mysql@db-prod-09",
+    "RemoteAddress": "10.20.30.62",
+    "Protocol": "RDP",
+    "Safe": "DBAccounts",
+    "Start": "2026-12-06T08:47:11Z",
+    "End": "2026-12-06T09:29:44Z"
+  },
+  {
+    "SessionID": "PSM-20261206-024",
+    "User": "mrodriguez",
+    "TargetAccount": "administrator@win-dc-04",
+    "RemoteAddress": "172.16.5.47",
+    "Protocol": "RDP",
+    "Safe": "WindowsAdmins",
+    "Start": "2026-12-06T10:05:19Z",
+    "End": "2026-12-06T10:51:02Z"
+  },
+  {
+    "SessionID": "PSM-20261206-025",
+    "User": "jsmith",
+    "TargetAccount": "root@linux-srv-13",
+    "RemoteAddress": "10.20.30.53",
+    "Protocol": "SSH",
+    "Safe": "LinuxServers",
+    "Start": "2026-12-06T13:22:08Z",
+    "End": null
+  }
+]

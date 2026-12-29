@@ -1,0 +1,252 @@
+[
+  {
+    "AuditID": "VAULT-20261201-001",
+    "Action": "PSM.Connect",
+    "User": "j.garcia",
+    "TargetAccount": "svc_backup",
+    "Safe": "SAFE-INFRA",
+    "Time": "2026-12-01T08:12:44Z",
+    "Address": "10.20.30.41",
+    "Reason": "Mantenimiento programado de copias"
+  },
+  {
+    "AuditID": "VAULT-20261201-002",
+    "Action": "PSM.Disconnect",
+    "User": "j.garcia",
+    "TargetAccount": "svc_backup",
+    "Safe": "SAFE-INFRA",
+    "Time": "2026-12-01T08:47:02Z",
+    "Address": "10.20.30.41",
+    "Reason": null
+  },
+  {
+    "AuditID": "VAULT-20261201-003",
+    "Action": "CPM.PasswordChange",
+    "User": "svc_cpm",
+    "TargetAccount": "svc_backup",
+    "Safe": "SAFE-INFRA",
+    "Time": "2026-12-01T09:00:15Z",
+    "Address": "10.20.30.10",
+    "Reason": "Rotación automática"
+  },
+  {
+    "AuditID": "VAULT-20261201-004",
+    "Action": "Safe.Access",
+    "User": "m.lopez",
+    "TargetAccount": null,
+    "Safe": "SAFE-DB",
+    "Time": "2026-12-01T09:21:33Z",
+    "Address": "10.20.40.77",
+    "Reason": "Consulta de credenciales"
+  },
+  {
+    "AuditID": "VAULT-20261201-005",
+    "Action": "Account.Add",
+    "User": "admin.vault",
+    "TargetAccount": "svc_reporting",
+    "Safe": "SAFE-DB",
+    "Time": "2026-12-01T09:35:08Z",
+    "Address": "10.20.40.2",
+    "Reason": "Alta de nueva cuenta de servicio"
+  },
+  {
+    "AuditID": "VAULT-20261201-006",
+    "Action": "PSM.Connect",
+    "User": "a.fernandez",
+    "TargetAccount": "root",
+    "Safe": "SAFE-LINUX",
+    "Time": "2026-12-01T10:02:19Z",
+    "Address": "10.20.50.13",
+    "Reason": "Diagnóstico de incidente INC-4471"
+  },
+  {
+    "AuditID": "VAULT-20261201-007",
+    "Action": "PSM.Disconnect",
+    "User": "a.fernandez",
+    "TargetAccount": "root",
+    "Safe": "SAFE-LINUX",
+    "Time": "2026-12-01T10:18:51Z",
+    "Address": "10.20.50.13",
+    "Reason": null
+  },
+  {
+    "AuditID": "VAULT-20261201-008",
+    "Action": "CPM.PasswordChange",
+    "User": "svc_cpm",
+    "TargetAccount": "svc_reporting",
+    "Safe": "SAFE-DB",
+    "Time": "2026-12-01T10:30:00Z",
+    "Address": "10.20.30.10",
+    "Reason": "Rotación automática"
+  },
+  {
+    "AuditID": "VAULT-20261201-009",
+    "Action": "Safe.Access",
+    "User": "c.ruiz",
+    "TargetAccount": null,
+    "Safe": "SAFE-NET",
+    "Time": "2026-12-01T11:04:27Z",
+    "Address": "10.20.60.55",
+    "Reason": "Revisión de accesos trimestral"
+  },
+  {
+    "AuditID": "VAULT-20261201-010",
+    "Action": "PSM.Connect",
+    "User": "c.ruiz",
+    "TargetAccount": "netadmin",
+    "Safe": "SAFE-NET",
+    "Time": "2026-12-01T11:15:40Z",
+    "Address": "10.20.60.55",
+    "Reason": "Cambio de configuración de firewall"
+  },
+  {
+    "AuditID": "VAULT-20261201-011",
+    "Action": "PSM.Disconnect",
+    "User": "c.ruiz",
+    "TargetAccount": "netadmin",
+    "Safe": "SAFE-NET",
+    "Time": "2026-12-01T11:52:09Z",
+    "Address": "10.20.60.55",
+    "Reason": null
+  },
+  {
+    "AuditID": "VAULT-20261201-012",
+    "Action": "Account.Add",
+    "User": "admin.vault",
+    "TargetAccount": "svc_monitor",
+    "Safe": "SAFE-INFRA",
+    "Time": "2026-12-01T12:08:44Z",
+    "Address": "10.20.40.2",
+    "Reason": "Alta de cuenta de monitorización"
+  },
+  {
+    "AuditID": "VAULT-20261201-013",
+    "Action": "Safe.Access",
+    "User": "p.sanchez",
+    "TargetAccount": null,
+    "Safe": "SAFE-APP",
+    "Time": "2026-12-01T13:22:11Z",
+    "Address": "10.20.70.88",
+    "Reason": "Despliegue de aplicación"
+  },
+  {
+    "AuditID": "VAULT-20261201-014",
+    "Action": "PSM.Connect",
+    "User": "p.sanchez",
+    "TargetAccount": "app_deploy",
+    "Safe": "SAFE-APP",
+    "Time": "2026-12-01T13:30:05Z",
+    "Address": "10.20.70.88",
+    "Reason": "Despliegue de aplicación v2.4.1"
+  },
+  {
+    "AuditID": "VAULT-20261201-015",
+    "Action": "PSM.Disconnect",
+    "User": "p.sanchez",
+    "TargetAccount": "app_deploy",
+    "Safe": "SAFE-APP",
+    "Time": "2026-12-01T13:44:37Z",
+    "Address": "10.20.70.88",
+    "Reason": null
+  },
+  {
+    "AuditID": "VAULT-20261201-016",
+    "Action": "CPM.PasswordChange",
+    "User": "svc_cpm",
+    "TargetAccount": "svc_monitor",
+    "Safe": "SAFE-INFRA",
+    "Time": "2026-12-01T14:00:12Z",
+    "Address": "10.20.30.10",
+    "Reason": "Rotación automática"
+  },
+  {
+    "AuditID": "VAULT-20261201-017",
+    "Action": "Safe.Access",
+    "User": "d.martin",
+    "TargetAccount": null,
+    "Safe": "SAFE-DB",
+    "Time": "2026-12-01T14:33:58Z",
+    "Address": "10.20.40.91",
+    "Reason": "Auditoría de accesos"
+  },
+  {
+    "AuditID": "VAULT-20261201-018",
+    "Action": "PSM.Connect",
+    "User": "d.martin",
+    "TargetAccount": "db_admin",
+    "Safe": "SAFE-DB",
+    "Time": "2026-12-01T14:40:21Z",
+    "Address": "10.20.40.91",
+    "Reason": "Optimización de consultas"
+  },
+  {
+    "AuditID": "VAULT-20261201-019",
+    "Action": "PSM.Disconnect",
+    "User": "d.martin",
+    "TargetAccount": "db_admin",
+    "Safe": "SAFE-DB",
+    "Time": "2026-12-01T15:12:46Z",
+    "Address": "10.20.40.91",
+    "Reason": null
+  },
+  {
+    "AuditID": "VAULT-20261201-020",
+    "Action": "Account.Add",
+    "User": "admin.vault",
+    "TargetAccount": "svc_ci",
+    "Safe": "SAFE-APP",
+    "Time": "2026-12-01T15:45:03Z",
+    "Address": "10.20.40.2",
+    "Reason": "Alta de cuenta para integración continua"
+  },
+  {
+    "AuditID": "VAULT-20261201-021",
+    "Action": "Safe.Access",
+    "User": "r.navarro",
+    "TargetAccount": null,
+    "Safe": "SAFE-LINUX",
+    "Time": "2026-12-01T16:10:29Z",
+    "Address": "10.20.50.24",
+    "Reason": "Revisión de cambios en servidores"
+  },
+  {
+    "AuditID": "VAULT-20261201-022",
+    "Action": "PSM.Connect",
+    "User": "r.navarro",
+    "TargetAccount": "ops_user",
+    "Safe": "SAFE-LINUX",
+    "Time": "2026-12-01T16:18:52Z",
+    "Address": "10.20.50.24",
+    "Reason": "Parcheo de seguridad"
+  },
+  {
+    "AuditID": "VAULT-20261201-023",
+    "Action": "PSM.Disconnect",
+    "User": "r.navarro",
+    "TargetAccount": "ops_user",
+    "Safe": "SAFE-LINUX",
+    "Time": "2026-12-01T16:55:14Z",
+    "Address": "10.20.50.24",
+    "Reason": null
+  },
+  {
+    "AuditID": "VAULT-20261201-024",
+    "Action": "CPM.PasswordChange",
+    "User": "svc_cpm",
+    "TargetAccount": "svc_ci",
+    "Safe": "SAFE-APP",
+    "Time": "2026-12-01T17:00:07Z",
+    "Address": "10.20.30.10",
+    "Reason": "Rotación automática"
+  },
+  {
+    "AuditID": "VAULT-20261201-025",
+    "Action": "Safe.Access",
+    "User": "admin.vault",
+    "TargetAccount": null,
+    "Safe": "SAFE-NET",
+    "Time": "2026-12-01T17:42:36Z",
+    "Address": "10.20.40.2",
+    "Reason": "Auditoría de permisos de safe"
+  }
+]
